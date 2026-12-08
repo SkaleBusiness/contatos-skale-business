@@ -1,0 +1,6 @@
+{
+  "name": "Skale Marketing | Links Oficiais",
+  "description": "Conheça a Skale Marketing. Entre em contato com nossos especialistas, explore nosso site e encontre nossa localização em Rio Verde, Goiás.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
